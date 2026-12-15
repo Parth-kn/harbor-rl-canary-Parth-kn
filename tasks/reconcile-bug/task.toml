@@ -1,0 +1,31 @@
+schema_version = "1.4"
+
+[task]
+name = "parth-kn/reconcile-bug"
+version = "1.0.0"
+authors = []
+keywords = ["python", "csv", "reconciliation", "rl"]
+
+[metadata]
+author_name = "Parth-kn"
+difficulty = "medium"
+category = "debugging"
+tags = ["python", "cli", "reconciliation"]
+
+[verifier]
+timeout_sec = 120.0
+
+[agent]
+timeout_sec = 180.0
+
+[environment]
+build_timeout_sec = 300.0
+cpus = 1
+memory_mb = 2048
+storage_mb = 10240
+gpus = 0
+mcp_servers = []
+
+[verifier.env]
+
+[solution.env]
